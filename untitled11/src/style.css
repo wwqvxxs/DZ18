@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f0fa;
+    color: #292438;
+    line-height: 1.6;
+}
+
+.container {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 16px;
+    box-sizing: border-box;
+}
+
+h1 {
+    color: #7c3aed;
+    font-size: 36px;
+    margin: 35px 0 20px;
+}
+
+h2 {
+    color: #7c3aed;
+    margin: 25px 0 10px;
+}
+
+p {
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    margin: 25px 0;
+}
+
+/* Исправленный тестовый блок */
+.test-overflow {
+    width: 600px;
+    max-width: 100%;
+    background: #7c3aed;
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin: 30px 0;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+}
+.test-overflow {
+    width: 600px;
+    background: #7c3aed;
+    color: white;
+    padding: 25px;
+}
